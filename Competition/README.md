@@ -28,7 +28,8 @@ The primary metric is **weekly score percentile within each competitor's own lea
 | 11 | 128.92 | 79.2% | 74.70 | 5.0% | Chris / Valaritas |
 | 12 | 111.72 | 20.8% | 107.76 | 35.0% | Tete |
 | 13 | 97.20 | 45.8% | 120.76 | 85.0% | Tete |
-| 14 | 105.34 | 37.5% | 115.08 | 65.0% | Tete |
+| 14 | 115.34 | 45.8% | 115.08 | 55.0% | Tete |
+| 15 | 0.00 | — | 0.00 | — | Pending |
 
 ### Tiebreakers
 
@@ -36,4 +37,4 @@ The primary metric is **weekly score percentile within each competitor's own lea
 2. Actual matchup result in each competitor's league (win > tie > loss).
 3. If still equal, the battle week is a tie and each gets 0.5 battle points.
 
-Generated automatically from Sleeper data at `2026-12-14T09:10:07.586861+00:00`.
+Generated automatically from Sleeper data at `2026-12-15T07:03:32.369359+00:00`.
