@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:59:45.593572+00:00",
+  "generated_at": "2026-12-18T07:12:06.969731+00:00",
   "competition_name": "Chris vs Tete Fantasy Battle",
   "season": "2026",
   "nfl_week": 15,
@@ -49,15 +49,15 @@
   },
   "standings": {
     "chris": {
-      "battle_points": 9.0,
-      "battle_wins": 9,
+      "battle_points": 10.0,
+      "battle_wins": 10,
       "battle_losses": 5,
       "battle_ties": 0
     },
     "tete": {
       "battle_points": 5.0,
       "battle_wins": 5,
-      "battle_losses": 9,
+      "battle_losses": 10,
       "battle_ties": 0
     }
   },
@@ -470,30 +470,30 @@
     },
     {
       "week": 15,
-      "battle_winner": null,
-      "decided_by": "pending",
+      "battle_winner": "chris",
+      "decided_by": "league_score_percentile",
       "competitors": {
         "chris": {
           "week": 15,
-          "status": "pending",
-          "score": 0.0,
+          "status": "scored",
+          "score": 7.6,
           "league_size": 12,
-          "league_score_percentile": null,
-          "league_score_z_score": null,
-          "league_week_rank": null,
-          "matchup_result": null,
-          "opponent_score": null
+          "league_score_percentile": 54.167,
+          "league_score_z_score": -0.0834,
+          "league_week_rank": 6,
+          "matchup_result": "W",
+          "opponent_score": 0.0
         },
         "tete": {
           "week": 15,
-          "status": "pending",
+          "status": "scored",
           "score": 0.0,
           "league_size": 10,
-          "league_score_percentile": null,
-          "league_score_z_score": null,
-          "league_week_rank": null,
-          "matchup_result": null,
-          "opponent_score": null
+          "league_score_percentile": 25.0,
+          "league_score_z_score": -0.904,
+          "league_week_rank": 6,
+          "matchup_result": "T",
+          "opponent_score": 0.0
         }
       }
     }
