@@ -6,8 +6,8 @@ Cross-league fantasy battle between **Chris / Valaritas** and **Tete**.
 
 | Competitor | Battle points | Weekly wins | Weekly losses | Weekly ties |
 |---|---:|---:|---:|---:|
-| Chris / Valaritas | 10.0 | 10 | 5 | 0 |
-| Tete | 5.0 | 5 | 10 | 0 |
+| Chris / Valaritas | 9.0 | 9 | 6 | 0 |
+| Tete | 6.0 | 6 | 9 | 0 |
 
 ## Weekly head-to-head
 
@@ -29,7 +29,7 @@ The primary metric is **weekly score percentile within each competitor's own lea
 | 12 | 111.72 | 20.8% | 107.76 | 35.0% | Tete |
 | 13 | 97.20 | 45.8% | 120.76 | 85.0% | Tete |
 | 14 | 115.34 | 45.8% | 115.08 | 55.0% | Tete |
-| 15 | 61.00 | 79.2% | 33.90 | 35.0% | Chris / Valaritas |
+| 15 | 91.50 | 37.5% | 89.90 | 45.0% | Tete |
 
 ### Tiebreakers
 
@@ -37,4 +37,4 @@ The primary metric is **weekly score percentile within each competitor's own lea
 2. Actual matchup result in each competitor's league (win > tie > loss).
 3. If still equal, the battle week is a tie and each gets 0.5 battle points.
 
-Generated automatically from Sleeper data at `2026-12-20T18:49:38.632880+00:00`.
+Generated automatically from Sleeper data at `2026-12-20T22:50:01.842533+00:00`.
