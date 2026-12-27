@@ -30,7 +30,7 @@ The primary metric is **weekly score percentile within each competitor's own lea
 | 13 | 97.20 | 45.8% | 120.76 | 85.0% | Tete |
 | 14 | 115.34 | 45.8% | 115.08 | 55.0% | Tete |
 | 15 | 106.10 | 20.8% | 115.90 | 55.0% | Tete |
-| 16 | 37.10 | 29.2% | 54.24 | 45.0% | Tete |
+| 16 | 46.20 | 4.2% | 63.54 | 15.0% | Tete |
 
 ### Tiebreakers
 
@@ -38,4 +38,4 @@ The primary metric is **weekly score percentile within each competitor's own lea
 2. Actual matchup result in each competitor's league (win > tie > loss).
 3. If still equal, the battle week is a tie and each gets 0.5 battle points.
 
-Generated automatically from Sleeper data at `2026-12-27T19:09:02.769191+00:00`.
+Generated automatically from Sleeper data at `2026-12-27T23:15:16.552183+00:00`.
