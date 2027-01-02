@@ -39,4 +39,4 @@ The primary metric is **weekly score percentile within each competitor's own lea
 2. Actual matchup result in each competitor's league (win > tie > loss).
 3. If still equal, the battle week is a tie and each gets 0.5 battle points.
 
-Generated automatically from Sleeper data at `2027-01-02T08:32:30.883058+00:00`.
+Generated automatically from Sleeper data at `2027-01-02T15:51:04.203970+00:00`.
